@@ -1,0 +1,78 @@
+body {
+  height: 100vh;
+}
+
+.news {
+  padding: 15px;
+}
+
+.head {
+  height: 100%;
+  width: 100%;
+  font-size: 5rem;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.align li {
+  display: inline;
+  list-style-type: none;
+  padding: 10px;
+}
+
+ul {
+  padding-left: 0%;
+}
+
+.pic {
+  display: grid;
+  grid-template-columns: repeat(6, 210px);
+  grid-template-rows: 400px 400px;
+  gap: 9px;
+}
+
+.item {
+  background-color: black;
+  position: relative;
+}
+
+.first {
+  grid-area: 1 / 1 / 2 / 4;
+}
+
+.second {
+  grid-area: 1 / 4 / 2 / 7;
+}
+
+.third {
+  grid-area: 2 / 1 / 3 / 3;
+}
+
+.fourth {
+  grid-area: 2 / 3 / 3 / 5;
+}
+
+.fifth {
+  grid-area: 2 / 5 / 3 / 7;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+p {
+  position: absolute;
+  top: 80%;
+  right: 55%;
+  padding: 10px;
+  color: #fff;
+  background-color: black;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  font-weight: bold;
+}
