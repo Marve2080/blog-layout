@@ -76,3 +76,18 @@ p {
   -webkit-backdrop-filter: blur(6px);
   font-weight: bold;
 }
+
+@media (max-width: 680px) {
+  body {
+    height: 100%;
+    width: 100%;
+  }
+  .head {
+    font-size: 2rem;
+  }
+
+  .pic {
+    display: flex;
+    flex-direction: column;
+  }
+}
